@@ -1,0 +1,6 @@
+{
+  "name": "두더지 팡! 아케이드",
+  "description": "단일 index.html로 즐기는 10초 타임어택 파스텔 풀밭 두더지 잡기 게임. 최고 점수와 TOP 3 랭킹이 브라우저에 저장됩니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
